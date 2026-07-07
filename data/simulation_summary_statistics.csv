@@ -1,0 +1,15 @@
+Model,Metric,Value (GBP)
+Arithmetic Normal Model,Mean,1276836.59
+Arithmetic Normal Model,Median,1003621.64
+Arithmetic Normal Model,Standard Deviation,974585.32
+Arithmetic Normal Model,5th Percentile,348949.58
+Arithmetic Normal Model,25th Percentile,643354.21
+Arithmetic Normal Model,75th Percentile,1597153.25
+Arithmetic Normal Model,95th Percentile,3107330.23
+Geometric Brownian Motion,Mean,1282385.00
+Geometric Brownian Motion,Median,1004925.96
+Geometric Brownian Motion,Standard Deviation,991589.97
+Geometric Brownian Motion,5th Percentile,340618.40
+Geometric Brownian Motion,25th Percentile,636975.72
+Geometric Brownian Motion,75th Percentile,1601216.62
+Geometric Brownian Motion,95th Percentile,3177878.72
